@@ -74,7 +74,7 @@ st.markdown(
 
 st.divider()
 
-url = f"http://openapi.seoul.go.kr:8088/{인증키}/json/CardSubwayStatsNew/1/1000/{use_ymd}"
+url = f"http://openapi.seoul.go.kr:8088/{api_key}/json/CardSubwayStatsNew/1/1000/{use_ymd}"
 response = requests.get(url)
 data = response.json()
 
